@@ -1,0 +1,7 @@
+xray
+xray.zip
+config.json
+test_config.json
+xray.log
+__pycache__/
+*.pyc
